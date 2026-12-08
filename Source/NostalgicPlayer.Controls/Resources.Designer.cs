@@ -151,6 +151,132 @@ namespace Polycode.NostalgicPlayer.Controls {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to A sweet, light theme in pastel pink with mint and baby blue accents..
+        /// </summary>
+        internal static string IDS_THEME_BUBBLEGUM_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_BUBBLEGUM_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Bubblegum.
+        /// </summary>
+        internal static string IDS_THEME_BUBBLEGUM_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_BUBBLEGUM_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A warm, light theme in sand and dune colors with terracotta, sky blue and sage accents..
+        /// </summary>
+        internal static string IDS_THEME_DESERT_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_DESERT_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Desert.
+        /// </summary>
+        internal static string IDS_THEME_DESERT_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_DESERT_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A dark gunmetal theme with brushed blue steel tones and icy cyan accents..
+        /// </summary>
+        internal static string IDS_THEME_MIDNIGHTSTEEL_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_MIDNIGHTSTEEL_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Midnight Steel.
+        /// </summary>
+        internal static string IDS_THEME_MIDNIGHTSTEEL_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_MIDNIGHTSTEEL_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A warm, light theme in cream with a chili red window frame, orange highlights and a green stem accent..
+        /// </summary>
+        internal static string IDS_THEME_REDCHILIPEPPER_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_REDCHILIPEPPER_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Red Chili Pepper.
+        /// </summary>
+        internal static string IDS_THEME_REDCHILIPEPPER_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_REDCHILIPEPPER_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A fresh, light theme in moss and leaf green with a deep forest green window frame and warm sunlight highlights..
+        /// </summary>
+        internal static string IDS_THEME_FOREST_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_FOREST_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Forest.
+        /// </summary>
+        internal static string IDS_THEME_FOREST_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_FOREST_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A warm, light theme in dawn peach with a coral sunrise window frame, golden highlights and soft rose selections..
+        /// </summary>
+        internal static string IDS_THEME_SUNRISE_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_SUNRISE_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sunrise.
+        /// </summary>
+        internal static string IDS_THEME_SUNRISE_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_SUNRISE_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A sweet, light theme in vanilla and banana yellow with a chocolate window frame, strawberry highlights and a cherry on top..
+        /// </summary>
+        internal static string IDS_THEME_BANANASPLIT_DESCRIPTION {
+            get {
+                return ResourceManager.GetString("IDS_THEME_BANANASPLIT_DESCRIPTION", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Banana Split.
+        /// </summary>
+        internal static string IDS_THEME_BANANASPLIT_NAME {
+            get {
+                return ResourceManager.GetString("IDS_THEME_BANANASPLIT_NAME", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to A dark theme with neutral gray colors and a blue accent. For those who like it dark..
         /// </summary>
         internal static string IDS_THEME_DARK_DESCRIPTION {

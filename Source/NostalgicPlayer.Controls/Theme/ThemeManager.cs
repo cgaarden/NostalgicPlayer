@@ -8,10 +8,17 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
 using Polycode.NostalgicPlayer.Controls.Events;
+using Polycode.NostalgicPlayer.Controls.Theme.BananaSplit;
+using Polycode.NostalgicPlayer.Controls.Theme.Bubblegum;
 using Polycode.NostalgicPlayer.Controls.Theme.Dark;
+using Polycode.NostalgicPlayer.Controls.Theme.Desert;
+using Polycode.NostalgicPlayer.Controls.Theme.Forest;
 using Polycode.NostalgicPlayer.Controls.Theme.Interfaces;
+using Polycode.NostalgicPlayer.Controls.Theme.MidnightSteel;
 using Polycode.NostalgicPlayer.Controls.Theme.Purple;
+using Polycode.NostalgicPlayer.Controls.Theme.RedChiliPepper;
 using Polycode.NostalgicPlayer.Controls.Theme.Standard;
+using Polycode.NostalgicPlayer.Controls.Theme.Sunrise;
 
 namespace Polycode.NostalgicPlayer.Controls.Theme
 {
@@ -26,6 +33,13 @@ namespace Polycode.NostalgicPlayer.Controls.Theme
 		[
 			new StandardTheme(),
 			new PurpleTheme(),
+			new BubblegumTheme(),
+			new DesertTheme(),
+			new MidnightSteelTheme(),
+			new RedChiliPepperTheme(),
+			new ForestTheme(),
+			new SunriseTheme(),
+			new BananaSplitTheme(),
 			new DarkTheme()
 		];
 
